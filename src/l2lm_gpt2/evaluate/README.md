@@ -7,7 +7,7 @@ Evaluation data are not included. Place CLAMS and MultiBLiMP JSONL files under
 |---|---|---|
 | CLAMS (Mueller et al., 2020) | [repository](https://github.com/aaronmueller/clams), [paper](https://aclanthology.org/2020.acl-main.490/) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | MultiBLiMP (Jumelet et al., 2026) | [dataset](https://huggingface.co/datasets/jumelet/multiblimp), [paper](https://aclanthology.org/2026.tacl-1.10/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| JBLiMP (Someya and Oseki, 2023) | [dataset](https://huggingface.co/datasets/polm-stability/jblimp), [repository](https://github.com/osekilab/JBLiMP) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| JBLiMP (Someya and Oseki, 2023) | [dataset](https://huggingface.co/datasets/polm-stability/jblimp), [paper](https://aclanthology.org/2023.findings-eacl.117/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 The repository's MIT license covers only the software. Dataset records and
 outputs containing them remain subject to the licenses above.

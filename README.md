@@ -26,14 +26,10 @@ uv run --frozen ./scripts/run_dissociate_50M.sh <L1> <RATIO> <OVERLAP> <GPU>
 ```
 
 `L1` is `en`, `de`, `ru`, or `ja`; `RATIO` is `0` or `50`; and `OVERLAP` is
-`full`, `no`, or `num1000`. The configuration uses seed `44`; see
-[docs/README.md](docs/README.md) for the complete three-seed protocol. Training
-JSONL files are read from `data/use`, and evaluation data must follow
+`full`, `no`, or `num1000`. The configuration uses seed `44`. Training data are
+available on [Hugging Face](https://huggingface.co/datasets/shin0729/cpos) and
+are read from `data/use`; evaluation data must follow
 [the evaluation layout](src/l2lm_gpt2/evaluate/README.md).
-
-## Citation
-
-See [CITATION.bib](CITATION.bib).
 
 ## License
 

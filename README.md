@@ -1,8 +1,6 @@
 # CPOS-HG
 
-Training code for the dissociated-vocabulary L1-to-L2 experiments in Yamaguchi
-et al. (EMNLP 2026). Data preparation, retrospective analysis, and plotting are
-not included.
+Training code for the dissociated-vocabulary L1-to-L2 experiments
 
 ## Setup
 

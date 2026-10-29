@@ -1,6 +1,7 @@
 # CPOS-HG
 
 Training code for the dissociated-vocabulary L1-to-L2 experiments
+Once a Tree, Always a Tree? Cross-lingual Transfer of Hierarchical Generalization in Language Models
 
 ## Setup
 
